@@ -89,4 +89,3 @@ async function loadData() {
   }
 }
 
-document.getElementById("loadBtn").addEventListener("click", loadData);
